@@ -10,7 +10,7 @@ on:
     branches: [dev, main]
   push:
     branches: [main]
-    tags: [ep2, ep3, eft]
+    tags: [ep2, ep3]
 
 concurrency:
   group: dominio-${{ github.ref }}
